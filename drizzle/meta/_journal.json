@@ -15,6 +15,13 @@
       "when": 1772577403079,
       "tag": "0001_condemned_stick",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1783342711827,
+      "tag": "0002_furry_zaran",
+      "breakpoints": true
     }
   ]
 }
